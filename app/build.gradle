@@ -1,0 +1,100 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.flynn.launcher'
+    compileSdk rootProject.ext.compileSdkVersion
+
+    defaultConfig {
+        applicationId "com.flynn.launcher"
+        minSdk rootProject.ext.minSdk
+        targetSdk rootProject.ext.targetSdkVersion
+        versionCode rootProject.ext.versionCode
+        versionName rootProject.ext.versionName
+
+        ndk {
+            abiFilters 'arm64-v8a', 'armeabi-v7a'
+        }
+    }
+
+    signingConfigs {
+        flynn {
+            storeFile file('../work/flynn.keystore')
+            storePassword System.getenv('FLYNN_KS_PASS') ?: 'flynn123456'
+            keyAlias System.getenv('FLYNN_KS_ALIAS') ?: 'flynn'
+            keyPassword System.getenv('FLYNN_KS_PASS') ?: 'flynn123456'
+        }
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['src']
+            res.srcDirs = ['res']
+            assets.srcDirs = ['build/min-assets']
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    packagingOptions {
+        jniLibs {
+            useLegacyPackaging true
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.flynn
+        }
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.flynn
+        }
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+            def ver = rootProject.ext.versionName
+            if (variant.buildType.name == 'release') {
+                outputFileName = "flynn\u684c\u9762${ver}.apk"
+            } else {
+                outputFileName = "flynn\u684c\u9762${ver}-${variant.buildType.name}.apk"
+            }
+        }
+    }
+}
+
+dependencies {
+    implementation project(':Bcore')
+}
+
+// 前端资源压缩混淆：assets/www -> build/min-assets/www（terser vendored 在 tools/）
+tasks.register('minifyWeb', Exec) {
+    inputs.dir('assets/www')
+    inputs.file(rootProject.file('tools/minify-web.mjs'))
+    inputs.file(rootProject.file('tools/verify-sound-distribution.mjs'))
+    inputs.file(rootProject.file('tools/verify-sr-official.mjs'))
+    inputs.file('sound-distribution.json')
+    outputs.dir(layout.buildDirectory.dir('min-assets'))
+    commandLine 'node',
+            rootProject.file('tools/minify-web.mjs').absolutePath,
+            file('assets/www').absolutePath,
+            layout.buildDirectory.dir('min-assets/www').get().asFile.absolutePath
+}
+tasks.configureEach { t ->
+    if (((t.name.startsWith('merge') || t.name.startsWith('generate')) && t.name.endsWith('Assets'))
+            || t.name.startsWith('lint') || t.name.contains('Lint')) {
+        t.dependsOn 'minifyWeb'
+    }
+}

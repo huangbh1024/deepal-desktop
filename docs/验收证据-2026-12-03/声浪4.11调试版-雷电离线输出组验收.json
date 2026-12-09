@@ -1,0 +1,32 @@
+{
+  "state": {
+    "saved": "cabin",
+    "selected": "cabin",
+    "disabled": true,
+    "blocked": true,
+    "status": "播放分组默认车内 0车外 0双组 0"
+  },
+  "rejected": {
+    "accepted": false,
+    "state": {
+      "active": false,
+      "serviceRequested": false,
+      "serviceRunning": false,
+      "requestedId": -1,
+      "routedId": -1,
+      "routedName": "",
+      "requestedIds": [],
+      "routedIds": [],
+      "routedNames": [],
+      "failedIds": [],
+      "routeReady": false,
+      "droppedChunks": 0,
+      "error": "output id not found: 2147483646",
+      "testRunning": false,
+      "testPhase": "idle",
+      "testResult": "idle",
+      "sampleRate": 48000,
+      "queuedChunks": 0
+    }
+  }
+}

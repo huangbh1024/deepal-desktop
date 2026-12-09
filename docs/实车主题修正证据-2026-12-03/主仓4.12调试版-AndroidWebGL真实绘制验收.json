@@ -1,0 +1,119 @@
+[
+  {
+    "mode": "webgl",
+    "webgl": {
+      "ok": true,
+      "ctxOpts": "webgl-aa",
+      "vendor": "WebKit",
+      "renderer": "WebKit WebGL",
+      "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+      "ctxErr": "",
+      "shaderErr": "",
+      "carTier": "pbr"
+    },
+    "assets": {
+      "scReady": true,
+      "scMeshes": 50,
+      "scTex": 10,
+      "scErr": "",
+      "voxManifest": true,
+      "voxMeshes": 9,
+      "voxErr": "",
+      "actorErr": "",
+      "realActors": 9
+    },
+    "actorSources": {
+      "webgl": {
+        "theme": "real",
+        "actors": 6,
+        "triangles": 28158,
+        "loading": 0,
+        "lego": 0,
+        "vox": 0,
+        "models": [
+          "Car",
+          "SUV",
+          "Truck",
+          "Pedestrian",
+          "MotorCycleWithDriver"
+        ]
+      }
+    }
+  },
+  {
+    "mode": "webgl",
+    "webgl": {
+      "ok": true,
+      "ctxOpts": "webgl-aa",
+      "vendor": "WebKit",
+      "renderer": "WebKit WebGL",
+      "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+      "ctxErr": "",
+      "shaderErr": "",
+      "carTier": "pbr"
+    },
+    "assets": {
+      "scReady": true,
+      "scMeshes": 52,
+      "scTex": 10,
+      "scErr": "",
+      "voxManifest": true,
+      "voxMeshes": 29,
+      "voxErr": "",
+      "actorErr": "",
+      "realActors": 9
+    },
+    "actorSources": {
+      "webgl": {
+        "theme": "toy",
+        "actors": 0,
+        "triangles": 0,
+        "loading": 0,
+        "lego": 6,
+        "vox": 0,
+        "models": []
+      }
+    }
+  },
+  {
+    "mode": "webgl",
+    "webgl": {
+      "ok": true,
+      "ctxOpts": "webgl-aa",
+      "vendor": "WebKit",
+      "renderer": "WebKit WebGL",
+      "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+      "ctxErr": "",
+      "shaderErr": "",
+      "carTier": "pbr"
+    },
+    "assets": {
+      "scReady": true,
+      "scMeshes": 52,
+      "scTex": 10,
+      "scErr": "",
+      "voxManifest": true,
+      "voxMeshes": 29,
+      "voxErr": "",
+      "actorErr": "",
+      "realActors": 9
+    },
+    "actorSources": {
+      "webgl": {
+        "theme": "real",
+        "actors": 6,
+        "triangles": 28158,
+        "loading": 0,
+        "lego": 0,
+        "vox": 0,
+        "models": [
+          "Car",
+          "SUV",
+          "Truck",
+          "Pedestrian",
+          "MotorCycleWithDriver"
+        ]
+      }
+    }
+  }
+]

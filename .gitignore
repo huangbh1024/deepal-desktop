@@ -1,0 +1,48 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+**/build/
+**/.cxx/
+**/.externalNativeBuild/
+local.properties
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.log
+
+# IDE & OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+.memsearch/
+
+# Build output & local tooling / scratch workspaces
+out/
+tools/*
+!tools/package.json
+!tools/package-lock.json
+!tools/minify-web.mjs
+!tools/verify-sound-distribution.mjs
+!tools/export-sr-lego.cs
+!tools/export-sr-lego.ps1
+!tools/export-sr-lego.mjs
+!tools/import-sr-official.py
+!tools/verify-sr-official.mjs
+!tools/node_modules/
+sample/
+output/
+_adbinstaller_src/
+browser-screenshots/
+/settings-panel-*.png
+
+# Ignore scratch work/ except the signing keystore required by app/build.gradle
+work/*
+!work/flynn.keystore
+
+# Python 测试缓存
+__pycache__/
+*.py[cod]

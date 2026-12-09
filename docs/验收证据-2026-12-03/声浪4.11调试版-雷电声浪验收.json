@@ -1,0 +1,530 @@
+[
+  {
+    "场景": "声浪仓实际28随包车型、8组录音及已有外部包",
+    "结果": [
+      "porsche-911-gt3",
+      "bmw-m4",
+      "honda-civic-type-r",
+      "nissan-gt-r",
+      "audi-rs7",
+      "vw-golf-gti",
+      "audi-r8-v10",
+      "amg-gt",
+      "ford-mustang-gt",
+      "toyota-gr-supra",
+      "tractor-1",
+      "v8-muscle",
+      "v8-supercharged",
+      "v8-gt",
+      "v10",
+      "v12",
+      "v6-twin-turbo",
+      "i4-turbo",
+      "boxer-4",
+      "turbine",
+      "rec-amg-gt3",
+      "rec-camaro-zl1",
+      "rec-dodge-hellcat",
+      "rec-ferarri-fxx-k",
+      "rec-ferarri-v6",
+      "rec-mustang-gt-500",
+      "rec-nissan-gtr",
+      "rec-spooky-halloweenq",
+      "local-dodge-hellcat"
+    ]
+  },
+  {
+    "场景": "真实本地包新增、层改名、同名内容覆盖和删除",
+    "结果": {
+      "initial": {
+        "profile": {
+          "id": "local-qa-web-regression",
+          "name": "qa-web-regression",
+          "group": "local",
+          "badge": "LOCAL",
+          "kind": "combustion",
+          "cylinders": 8,
+          "idleRpm": 1100,
+          "redlineRpm": 2100,
+          "gearRatios": [
+            3.6,
+            2.4,
+            1.7,
+            1.3,
+            1,
+            0.8
+          ],
+          "finalDrive": 3.4,
+          "shiftTime": 0.15,
+          "recordingGain": 1,
+          "recording": {
+            "layers": [
+              {
+                "file": "local:qa-web-regression/idle.wav",
+                "at": 0,
+                "len": 1,
+                "rpm": 1100
+              },
+              {
+                "file": "local:qa-web-regression/on_2000.wav",
+                "at": 0,
+                "len": 1,
+                "rpm": 2000
+              }
+            ],
+            "breath": [],
+            "throttle": {
+              "hz": 1200,
+              "closed": -7
+            }
+          },
+          "description": "本地导入采样包（车机 flynn-sounds 目录）",
+          "localRevision": "[\"idle.wav:32044:1796300184000;on_2000.wav:32044:1796300184000;\",[\"idle.wav\",\"on_2000.wav\"]]"
+        },
+        "cache": [
+          "sounds/911-gt3/pack-9f7d5964f1.opus",
+          "local:qa-web-regression/idle.wav",
+          "local:qa-web-regression/on_2000.wav"
+        ],
+        "status": "音源已预载，点击启动即可播放。"
+      },
+      "changed": {
+        "profile": {
+          "id": "local-qa-web-regression",
+          "name": "qa-web-regression",
+          "group": "local",
+          "badge": "LOCAL",
+          "kind": "combustion",
+          "cylinders": 8,
+          "idleRpm": 2200,
+          "redlineRpm": 4200,
+          "gearRatios": [
+            3.6,
+            2.4,
+            1.7,
+            1.3,
+            1,
+            0.8
+          ],
+          "finalDrive": 3.4,
+          "shiftTime": 0.15,
+          "recordingGain": 1,
+          "recording": {
+            "layers": [
+              {
+                "file": "local:qa-web-regression/idle.wav",
+                "at": 0,
+                "len": 1,
+                "rpm": 2200
+              },
+              {
+                "file": "local:qa-web-regression/on_4000.wav",
+                "at": 0,
+                "len": 1,
+                "rpm": 4000
+              }
+            ],
+            "breath": [],
+            "throttle": {
+              "hz": 1200,
+              "closed": -7
+            }
+          },
+          "description": "本地导入采样包（车机 flynn-sounds 目录）",
+          "localRevision": "[\"idle.wav:32044:1796300184000;on_4000.wav:32044:1796300184000;\",[\"idle.wav\",\"on_4000.wav\"]]"
+        },
+        "cache": [
+          "sounds/911-gt3/pack-9f7d5964f1.opus",
+          "local:qa-web-regression/idle.wav",
+          "local:qa-web-regression/on_4000.wav"
+        ],
+        "status": "音源已预载，点击启动即可播放。"
+      },
+      "overwritten": {
+        "profile": {
+          "id": "local-qa-web-regression",
+          "name": "qa-web-regression",
+          "group": "local",
+          "badge": "LOCAL",
+          "kind": "combustion",
+          "cylinders": 8,
+          "idleRpm": 2200,
+          "redlineRpm": 4200,
+          "gearRatios": [
+            3.6,
+            2.4,
+            1.7,
+            1.3,
+            1,
+            0.8
+          ],
+          "finalDrive": 3.4,
+          "shiftTime": 0.15,
+          "recordingGain": 1,
+          "recording": {
+            "layers": [
+              {
+                "file": "local:qa-web-regression/idle.wav",
+                "at": 0,
+                "len": 1,
+                "rpm": 2200
+              },
+              {
+                "file": "local:qa-web-regression/on_4000.wav",
+                "at": 0,
+                "len": 0.5,
+                "rpm": 4000
+              }
+            ],
+            "breath": [],
+            "throttle": {
+              "hz": 1200,
+              "closed": -7
+            }
+          },
+          "description": "本地导入采样包（车机 flynn-sounds 目录）",
+          "localRevision": "[\"idle.wav:32044:1796300184000;on_4000.wav:16044:1796300184000;\",[\"idle.wav\",\"on_4000.wav\"]]"
+        },
+        "cache": [
+          "sounds/911-gt3/pack-9f7d5964f1.opus",
+          "local:qa-web-regression/idle.wav",
+          "local:qa-web-regression/on_4000.wav"
+        ],
+        "status": "音源已预载，点击启动即可播放。"
+      },
+      "removed": {
+        "profile": {
+          "id": "porsche-911-gt3",
+          "name": "保时捷 911 GT3",
+          "group": "brand",
+          "badge": "911",
+          "tag": "9000 转",
+          "description": "4.0 升自吸水平对置六缸，真车车内录音：从怠速到 8500 转全是原声，高转时尖锐的金属嘶吼，PDK 换挡干脆利落。",
+          "kind": "combustion",
+          "cylinders": 6,
+          "idleRpm": 800,
+          "redlineRpm": 9000,
+          "gearRatios": [
+            3.75,
+            2.38,
+            1.72,
+            1.34,
+            1.11,
+            0.96,
+            0.84
+          ],
+          "finalDrive": 4.3,
+          "shiftTime": 0.06,
+          "sound": {
+            "rolloff": 0.72,
+            "halfOrder": 0.12,
+            "irregularity": 0.12,
+            "seed": 911,
+            "drive": 0.4,
+            "cutoff": [
+              1200,
+              7800
+            ],
+            "resonance": 1.6,
+            "body": {
+              "freq": 280,
+              "gain": 4
+            },
+            "exhaustIR": {
+              "decay": 0.16,
+              "wet": 0.3,
+              "brightness": 0.9
+            },
+            "intake": 0.55,
+            "pops": 0.5,
+            "lope": 0.1,
+            "gain": 1.05,
+            "pulse": {
+              "gains": [
+                1,
+                0.9,
+                1,
+                0.9,
+                1,
+                0.9
+              ],
+              "roughness": 0.12,
+              "pipes": [
+                [
+                  1.2,
+                  0.5
+                ],
+                [
+                  0.45,
+                  0.42
+                ]
+              ],
+              "direct": 0.6
+            }
+          },
+          "recording": {
+            "layers": [
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 0.1,
+                "len": 0.6,
+                "rpm": 800
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 0.9,
+                "len": 0.564667,
+                "rpm": 1700.118
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 1.664667,
+                "len": 0.6,
+                "rpm": 2000
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 2.464667,
+                "len": 0.576,
+                "rpm": 2500
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 3.240667,
+                "len": 0.6,
+                "rpm": 3000
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 4.040667,
+                "len": 0.61725,
+                "rpm": 3499.392
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 4.857917,
+                "len": 0.6,
+                "rpm": 4000
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 5.657917,
+                "len": 0.586667,
+                "rpm": 4500
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 6.444583,
+                "len": 0.6,
+                "rpm": 5000
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 7.244583,
+                "len": 0.611333,
+                "rpm": 5496.183
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 8.055917,
+                "len": 0.6,
+                "rpm": 6000
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 8.855917,
+                "len": 0.590667,
+                "rpm": 6501.129
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 9.646583,
+                "len": 0.599375,
+                "rpm": 7007.299
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 10.445958,
+                "len": 0.608,
+                "rpm": 7500
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 11.253958,
+                "len": 0.6,
+                "rpm": 8000
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 12.053958,
+                "len": 0.59325,
+                "rpm": 8495.575
+              }
+            ],
+            "breath": [
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 12.847208,
+                "len": 3,
+                "rpm": 800
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 16.047208,
+                "len": 1.976333,
+                "rpm": 1700.118
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 18.223542,
+                "len": 1.98,
+                "rpm": 2000
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 20.403542,
+                "len": 2.016,
+                "rpm": 2500
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 22.619542,
+                "len": 2,
+                "rpm": 3000
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 24.819542,
+                "len": 1.988917,
+                "rpm": 3499.392
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 27.008458,
+                "len": 2.01,
+                "rpm": 4000
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 29.218458,
+                "len": 2,
+                "rpm": 4500
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 31.418458,
+                "len": 1.992,
+                "rpm": 5000
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 33.610458,
+                "len": 2.008667,
+                "rpm": 5496.183
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 35.819125,
+                "len": 2,
+                "rpm": 6000
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 38.019125,
+                "len": 1.9935,
+                "rpm": 6501.129
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 40.212625,
+                "len": 2.003625,
+                "rpm": 7007.299
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 42.41625,
+                "len": 2,
+                "rpm": 7500
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 44.61625,
+                "len": 1.995,
+                "rpm": 8000
+              },
+              {
+                "file": "/sounds/911-gt3/pack-9f7d5964f1.opus",
+                "at": 46.81125,
+                "len": 2.00575,
+                "rpm": 8495.575
+              }
+            ],
+            "synthBelow": 700,
+            "phased": true,
+            "throttle": {
+              "hz": 1200,
+              "closed": -9,
+              "overrun": [
+                0.42,
+                -10
+              ]
+            },
+            "fallback": {
+              "/sounds/911-gt3/pack-9f7d5964f1.opus": "/sounds/911-gt3/pack-9f7d5964f1.flac"
+            }
+          },
+          "recordingGain": 1.07,
+          "gauge": "gt3",
+          "accent": "#facc15"
+        },
+        "cache": [
+          "sounds/911-gt3/pack-9f7d5964f1.opus"
+        ],
+        "status": "音源已预载，点击启动即可播放。"
+      }
+    }
+  },
+  {
+    "场景": "离线输出组明确拒绝、无默认降级",
+    "结果": {
+      "state": {
+        "running": false,
+        "loading": false,
+        "rpm": 0,
+        "speed": 0,
+        "gear": 1,
+        "throttle": 0,
+        "brake": 0,
+        "recorded": false,
+        "sourceCount": 0,
+        "mode": "stopped"
+      },
+      "blocked": true,
+      "warning": "所选输出组没有可用设备，声浪已静音"
+    }
+  },
+  {
+    "场景": "真实WebAudio背景音乐停引擎及换车型仍持续运行",
+    "结果": {
+      "before": {
+        "sources": 1,
+        "context": "running",
+        "bgm": true,
+        "engine": false
+      },
+      "stopped": {
+        "sources": 1,
+        "context": "running",
+        "bgm": true,
+        "engine": false
+      },
+      "switched": {
+        "sources": 1,
+        "context": "running",
+        "bgm": true,
+        "engine": false
+      },
+      "限制": "检查声源和AudioContext状态，未声称真实扬声器听感"
+    }
+  }
+]

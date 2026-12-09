@@ -1,0 +1,128 @@
+[
+  {
+    "场景": "真实盒模型完全离屏停订阅、复位恢复",
+    "结果": {
+      "visible": {
+        "active": true,
+        "live": false,
+        "ageMs": -1,
+        "seq": 0,
+        "datagrams": 6,
+        "mode": "",
+        "hostLight": null,
+        "lanes": [],
+        "path": [],
+        "stops": [],
+        "objs": []
+      },
+      "hidden": {
+        "active": false,
+        "live": false,
+        "ageMs": -1,
+        "seq": 0,
+        "datagrams": 6,
+        "mode": "",
+        "hostLight": null,
+        "lanes": [],
+        "path": [],
+        "stops": [],
+        "objs": []
+      },
+      "restored": {
+        "active": true,
+        "live": false,
+        "ageMs": -1,
+        "seq": 0,
+        "datagrams": 6,
+        "mode": "",
+        "hostLight": null,
+        "lanes": [],
+        "path": [],
+        "stops": [],
+        "objs": []
+      }
+    }
+  },
+  {
+    "场景": "照片批量创建、同步更新和四轮重建注销",
+    "结果": [
+      {
+        "cards": 3,
+        "images": 3,
+        "listeners": 3,
+        "closers": 1
+      },
+      {
+        "cards": 3,
+        "images": 3,
+        "listeners": 3,
+        "closers": 1
+      },
+      {
+        "cards": 3,
+        "images": 3,
+        "listeners": 3,
+        "closers": 1
+      },
+      {
+        "cards": 3,
+        "images": 3,
+        "listeners": 3,
+        "closers": 1
+      }
+    ]
+  },
+  {
+    "场景": "宠物批量创建与三轮重建释放",
+    "结果": [
+      {
+        "cards": 3,
+        "images": 3,
+        "listeners": 3,
+        "visible": 3,
+        "closers": 1
+      },
+      {
+        "cards": 3,
+        "images": 3,
+        "listeners": 3,
+        "visible": 3,
+        "closers": 1
+      },
+      {
+        "cards": 3,
+        "images": 3,
+        "listeners": 3,
+        "visible": 3,
+        "closers": 1
+      }
+    ]
+  },
+  {
+    "场景": "应用宫格批量创建刷新",
+    "结果": {
+      "cards": 3,
+      "closers": 1
+    }
+  },
+  {
+    "场景": "雷电WebView真实WebGL锁定后2D替换、改尺寸绘制",
+    "结果": {
+      "webglLocked": true,
+      "replaced": true,
+      "aria": "验收画布",
+      "rows": [
+        {
+          "width": 240,
+          "height": 180,
+          "nonempty": true
+        },
+        {
+          "width": 480,
+          "height": 300,
+          "nonempty": true
+        }
+      ]
+    }
+  }
+]

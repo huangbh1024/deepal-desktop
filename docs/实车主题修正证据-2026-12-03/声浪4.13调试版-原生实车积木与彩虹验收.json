@@ -1,0 +1,468 @@
+[
+  {
+    "场景": "当前安装版本",
+    "结果": {
+      "sdk": 34,
+      "abi": "x86_64",
+      "isEmulator": true,
+      "brand": "REDMI",
+      "model": "25060RK16C",
+      "display": "1920x1080",
+      "isCar": false,
+      "version": "4.13"
+    }
+  },
+  {
+    "场景": "直接旧组合real加true被完整实车防御",
+    "结果": {
+      "appearance": {
+        "paintColor": "#F5F7FA",
+        "plateText": "",
+        "plateStyle": "ev",
+        "sceneTheme": "real",
+        "carLego": false
+      },
+      "diag": {
+        "engine": "native-gles2",
+        "renderer": "Adreno (TM) 750",
+        "vendor": "Qualcomm",
+        "version": "OpenGL ES 3.1 v1",
+        "carTier": "PBR",
+        "msaa": "MSAA4x-D24",
+        "slots": 2,
+        "sceneTheme": "real",
+        "carLego": false,
+        "legoReady": false,
+        "legoModels": 0,
+        "selfStudMeshes": 2,
+        "scReady": true,
+        "scMeshes": 52,
+        "actorDefs": 9,
+        "voxMeshes": 10,
+        "srCameras": {
+          "card-2": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          },
+          "card-1": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          }
+        },
+        "actorSources": {
+          "card-2": {
+            "frame": 37,
+            "sceneTheme": "real",
+            "carLego": false,
+            "originalActors": 6,
+            "legoActors": 0,
+            "voxActors": 0
+          },
+          "card-1": {
+            "frame": 36,
+            "sceneTheme": "real",
+            "carLego": false,
+            "originalActors": 6,
+            "legoActors": 0,
+            "voxActors": 0
+          }
+        }
+      },
+      "theme": "light"
+    }
+  },
+  {
+    "场景": "界面积木主题采用新模型及凸点",
+    "结果": {
+      "appearance": {
+        "paintColor": "#F5F7FA",
+        "plateText": "",
+        "plateStyle": "ev",
+        "sceneTheme": "toy",
+        "carLego": true
+      },
+      "diag": {
+        "engine": "native-gles2",
+        "renderer": "Adreno (TM) 750",
+        "vendor": "Qualcomm",
+        "version": "OpenGL ES 3.1 v1",
+        "carTier": "PBR",
+        "msaa": "MSAA4x-D24",
+        "slots": 2,
+        "sceneTheme": "toy",
+        "carLego": true,
+        "legoReady": true,
+        "legoModels": 43,
+        "selfStudMeshes": 2,
+        "scReady": true,
+        "scMeshes": 52,
+        "actorDefs": 9,
+        "voxMeshes": 10,
+        "srCameras": {
+          "card-2": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          },
+          "card-1": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          }
+        },
+        "actorSources": {
+          "card-2": {
+            "frame": 117,
+            "sceneTheme": "toy",
+            "carLego": true,
+            "originalActors": 0,
+            "legoActors": 6,
+            "voxActors": 0
+          },
+          "card-1": {
+            "frame": 119,
+            "sceneTheme": "toy",
+            "carLego": true,
+            "originalActors": 0,
+            "legoActors": 6,
+            "voxActors": 0
+          }
+        }
+      },
+      "theme": "light"
+    }
+  },
+  {
+    "场景": "积木夜间仍采用新模型",
+    "结果": {
+      "appearance": {
+        "paintColor": "#F5F7FA",
+        "plateText": "",
+        "plateStyle": "ev",
+        "sceneTheme": "toy",
+        "carLego": true
+      },
+      "diag": {
+        "engine": "native-gles2",
+        "renderer": "Adreno (TM) 750",
+        "vendor": "Qualcomm",
+        "version": "OpenGL ES 3.1 v1",
+        "carTier": "PBR",
+        "msaa": "MSAA4x-D24",
+        "slots": 2,
+        "sceneTheme": "toy",
+        "carLego": true,
+        "legoReady": true,
+        "legoModels": 43,
+        "selfStudMeshes": 2,
+        "scReady": true,
+        "scMeshes": 52,
+        "actorDefs": 9,
+        "voxMeshes": 10,
+        "srCameras": {
+          "card-2": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          },
+          "card-1": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          }
+        },
+        "actorSources": {
+          "card-2": {
+            "frame": 150,
+            "sceneTheme": "toy",
+            "carLego": true,
+            "originalActors": 0,
+            "legoActors": 6,
+            "voxActors": 0
+          },
+          "card-1": {
+            "frame": 152,
+            "sceneTheme": "toy",
+            "carLego": true,
+            "originalActors": 0,
+            "legoActors": 6,
+            "voxActors": 0
+          }
+        }
+      },
+      "theme": "dark"
+    }
+  },
+  {
+    "场景": "已预热积木后切实车恢复原模型及材质",
+    "结果": {
+      "appearance": {
+        "paintColor": "#F5F7FA",
+        "plateText": "",
+        "plateStyle": "ev",
+        "sceneTheme": "real",
+        "carLego": false
+      },
+      "diag": {
+        "engine": "native-gles2",
+        "renderer": "Adreno (TM) 750",
+        "vendor": "Qualcomm",
+        "version": "OpenGL ES 3.1 v1",
+        "carTier": "PBR",
+        "msaa": "MSAA4x-D24",
+        "slots": 2,
+        "sceneTheme": "real",
+        "carLego": false,
+        "legoReady": true,
+        "legoModels": 43,
+        "selfStudMeshes": 2,
+        "scReady": true,
+        "scMeshes": 52,
+        "actorDefs": 9,
+        "voxMeshes": 10,
+        "srCameras": {
+          "card-2": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          },
+          "card-1": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          }
+        },
+        "actorSources": {
+          "card-2": {
+            "frame": 174,
+            "sceneTheme": "real",
+            "carLego": false,
+            "originalActors": 6,
+            "legoActors": 0,
+            "voxActors": 0
+          },
+          "card-1": {
+            "frame": 176,
+            "sceneTheme": "real",
+            "carLego": false,
+            "originalActors": 6,
+            "legoActors": 0,
+            "voxActors": 0
+          }
+        }
+      },
+      "theme": "dark"
+    }
+  },
+  {
+    "场景": "三轮反复切换后实车无积木残留",
+    "结果": {
+      "appearance": {
+        "paintColor": "#F5F7FA",
+        "plateText": "",
+        "plateStyle": "ev",
+        "sceneTheme": "real",
+        "carLego": false
+      },
+      "diag": {
+        "engine": "native-gles2",
+        "renderer": "Adreno (TM) 750",
+        "vendor": "Qualcomm",
+        "version": "OpenGL ES 3.1 v1",
+        "carTier": "PBR",
+        "msaa": "MSAA4x-D24",
+        "slots": 2,
+        "sceneTheme": "real",
+        "carLego": false,
+        "legoReady": true,
+        "legoModels": 43,
+        "selfStudMeshes": 2,
+        "scReady": true,
+        "scMeshes": 52,
+        "actorDefs": 9,
+        "voxMeshes": 10,
+        "srCameras": {
+          "card-2": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          },
+          "card-1": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          }
+        },
+        "actorSources": {
+          "card-2": {
+            "frame": 265,
+            "sceneTheme": "real",
+            "carLego": false,
+            "originalActors": 6,
+            "legoActors": 0,
+            "voxActors": 0
+          },
+          "card-1": {
+            "frame": 267,
+            "sceneTheme": "real",
+            "carLego": false,
+            "originalActors": 6,
+            "legoActors": 0,
+            "voxActors": 0
+          }
+        }
+      },
+      "theme": "light"
+    }
+  },
+  {
+    "场景": "放大实例仍使用原模型",
+    "结果": {
+      "appearance": {
+        "paintColor": "#F5F7FA",
+        "plateText": "",
+        "plateStyle": "ev",
+        "sceneTheme": "real",
+        "carLego": false
+      },
+      "diag": {
+        "engine": "native-gles2",
+        "renderer": "Adreno (TM) 750",
+        "vendor": "Qualcomm",
+        "version": "OpenGL ES 3.1 v1",
+        "carTier": "PBR",
+        "msaa": "MSAA4x-D24",
+        "slots": 3,
+        "sceneTheme": "real",
+        "carLego": false,
+        "legoReady": true,
+        "legoModels": 43,
+        "selfStudMeshes": 2,
+        "scReady": true,
+        "scMeshes": 52,
+        "actorDefs": 9,
+        "voxMeshes": 10,
+        "srCameras": {
+          "zoom-3": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          },
+          "card-2": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          },
+          "card-1": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          }
+        },
+        "actorSources": {
+          "zoom-3": {
+            "frame": 17,
+            "sceneTheme": "real",
+            "carLego": false,
+            "originalActors": 6,
+            "legoActors": 0,
+            "voxActors": 0
+          },
+          "card-2": {
+            "frame": 266,
+            "sceneTheme": "real",
+            "carLego": false,
+            "originalActors": 6,
+            "legoActors": 0,
+            "voxActors": 0
+          },
+          "card-1": {
+            "frame": 268,
+            "sceneTheme": "real",
+            "carLego": false,
+            "originalActors": 6,
+            "legoActors": 0,
+            "voxActors": 0
+          }
+        }
+      },
+      "theme": "light"
+    }
+  },
+  {
+    "场景": "旧偏好real加true重载后自动修正并持久化",
+    "结果": {
+      "appearance": {
+        "paintColor": "#F5F7FA",
+        "plateText": "",
+        "plateStyle": "ev",
+        "sceneTheme": "real",
+        "carLego": false
+      },
+      "saved": "false"
+    }
+  },
+  {
+    "场景": "重载后实际原模型无积木",
+    "结果": {
+      "appearance": {
+        "paintColor": "#F5F7FA",
+        "plateText": "",
+        "plateStyle": "ev",
+        "sceneTheme": "real",
+        "carLego": false
+      },
+      "diag": {
+        "engine": "native-gles2",
+        "renderer": "Adreno (TM) 750",
+        "vendor": "Qualcomm",
+        "version": "OpenGL ES 3.1 v1",
+        "carTier": "PBR",
+        "msaa": "MSAA4x-D24",
+        "slots": 2,
+        "sceneTheme": "real",
+        "carLego": false,
+        "legoReady": true,
+        "legoModels": 43,
+        "selfStudMeshes": 2,
+        "scReady": true,
+        "scMeshes": 52,
+        "actorDefs": 9,
+        "voxMeshes": 10,
+        "srCameras": {
+          "card-2": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          },
+          "card-1": {
+            "yaw": 0,
+            "pitch": 0,
+            "zoom": 1
+          }
+        },
+        "actorSources": {
+          "card-2": {
+            "frame": 302,
+            "sceneTheme": "real",
+            "carLego": false,
+            "originalActors": 6,
+            "legoActors": 0,
+            "voxActors": 0
+          },
+          "card-1": {
+            "frame": 301,
+            "sceneTheme": "real",
+            "carLego": false,
+            "originalActors": 6,
+            "legoActors": 0,
+            "voxActors": 0
+          }
+        }
+      },
+      "theme": "light"
+    }
+  }
+]

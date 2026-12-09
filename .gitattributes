@@ -1,0 +1,2 @@
+# 官方原始资源逐字节锁源，禁止检出时自动转换换行符。
+app/assets/www/sr/official/** -text whitespace=trailing-space,space-before-tab,cr-at-eol

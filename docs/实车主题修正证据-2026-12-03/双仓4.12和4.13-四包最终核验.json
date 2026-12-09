@@ -1,0 +1,152 @@
+{
+  "结果": "全部通过",
+  "APK": {
+    "主仓debug": {
+      "文件": "D:\\flynn\\zhuomian-cheji\\app\\build\\outputs\\apk\\debug\\flynn桌面4.12-debug.apk",
+      "字节": 25255874,
+      "SHA256": "58a0e1efdc2d4a6e35cf1e326c872c2f893fbb909337990aeee614ca8e7c2ad9",
+      "可调试": true,
+      "包名": "com.flynn.launcher",
+      "版本名": "4.12",
+      "版本号": 22,
+      "签名有效": true,
+      "证书SHA256": [
+        "456278156426c87db6726a27f6757c43e0f930d53f0fcb455256df61763c5218"
+      ],
+      "签名方案": [
+        "v2"
+      ],
+      "车型数": 20,
+      "专属车型数": 0,
+      "音源引用数": 11,
+      "乐高资源数": 184,
+      "乐高模型数": 43,
+      "重复ZIP路径": 0,
+      "源码资源SHA一致": true,
+      "多指入口保留": true
+    },
+    "主仓release": {
+      "文件": "D:\\flynn\\zhuomian-cheji\\app\\build\\outputs\\apk\\release\\flynn桌面4.12.apk",
+      "字节": 21827649,
+      "SHA256": "4330bd951302a22435759272c93dd3941f13274f9a3640177fc47f185503fc68",
+      "可调试": false,
+      "包名": "com.flynn.launcher",
+      "版本名": "4.12",
+      "版本号": 22,
+      "签名有效": true,
+      "证书SHA256": [
+        "456278156426c87db6726a27f6757c43e0f930d53f0fcb455256df61763c5218"
+      ],
+      "签名方案": [
+        "v2"
+      ],
+      "车型数": 20,
+      "专属车型数": 0,
+      "音源引用数": 11,
+      "乐高资源数": 184,
+      "乐高模型数": 43,
+      "重复ZIP路径": 0,
+      "源码资源SHA一致": true,
+      "多指入口保留": true
+    },
+    "声浪仓debug": {
+      "文件": "D:\\flynn\\zhuomian-cheji-sound\\app\\build\\outputs\\apk\\debug\\flynn桌面4.13-debug.apk",
+      "字节": 27386815,
+      "SHA256": "0a95d81f7761848e2f9a4a15fccd16dc0906ff11e40207ff4b6162ee37476cb2",
+      "可调试": true,
+      "包名": "com.flynn.launcher",
+      "版本名": "4.13",
+      "版本号": 23,
+      "签名有效": true,
+      "证书SHA256": [
+        "456278156426c87db6726a27f6757c43e0f930d53f0fcb455256df61763c5218"
+      ],
+      "签名方案": [
+        "v2"
+      ],
+      "车型数": 28,
+      "专属车型数": 8,
+      "音源引用数": 93,
+      "乐高资源数": 184,
+      "乐高模型数": 43,
+      "重复ZIP路径": 0,
+      "源码资源SHA一致": true,
+      "多指入口保留": true
+    },
+    "声浪仓release": {
+      "文件": "D:\\flynn\\zhuomian-cheji-sound\\app\\build\\outputs\\apk\\release\\flynn桌面4.13.apk",
+      "字节": 23702166,
+      "SHA256": "f5072d29e26f0360c43d6905ee7c6f2e5ff900dcfb44e510f360faa20fea0638",
+      "可调试": false,
+      "包名": "com.flynn.launcher",
+      "版本名": "4.13",
+      "版本号": 23,
+      "签名有效": true,
+      "证书SHA256": [
+        "456278156426c87db6726a27f6757c43e0f930d53f0fcb455256df61763c5218"
+      ],
+      "签名方案": [
+        "v2"
+      ],
+      "车型数": 28,
+      "专属车型数": 8,
+      "音源引用数": 93,
+      "乐高资源数": 184,
+      "乐高模型数": 43,
+      "重复ZIP路径": 0,
+      "源码资源SHA一致": true,
+      "多指入口保留": true
+    }
+  },
+  "双仓比对": {
+    "debug": {
+      "共享资源数": 426,
+      "共享资源SHA一致": true,
+      "专属音频数": 82,
+      "专属音频目录": [
+        "amg-gt3",
+        "camaro-zl1",
+        "dodge-hellcat",
+        "ferarri-fxx-k",
+        "ferarri-v6",
+        "mustang-gt-500",
+        "nissan-gtr",
+        "spooky-halloweenq"
+      ],
+      "主仓外部录音排除组数": 8,
+      "声浪仓外部录音排除组数": 0
+    },
+    "release": {
+      "共享资源数": 426,
+      "共享资源SHA一致": true,
+      "专属音频数": 82,
+      "专属音频目录": [
+        "amg-gt3",
+        "camaro-zl1",
+        "dodge-hellcat",
+        "ferarri-fxx-k",
+        "ferarri-v6",
+        "mustang-gt-500",
+        "nissan-gtr",
+        "spooky-halloweenq"
+      ],
+      "主仓外部录音排除组数": 8,
+      "声浪仓外部录音排除组数": 0
+    }
+  },
+  "主仓原始音源基线": {
+    "原有20车型对象与BGM等字段保留": true,
+    "外部录音排除组数": 8,
+    "当前profilesSHA256": "7ebf849fc95a7a3a2cc490a38126eff1d87448299592f778b83b3c7caef64e3c",
+    "原有随包音源数": 11,
+    "原有音源SHA保留": true
+  },
+  "声浪原始录音基线": {
+    "原有专属录音数": 82,
+    "原有专属录音SHA保留": true
+  },
+  "共享源码文件数": {
+    "app/src": 23,
+    "third_party/blackbox/Bcore/src": 627
+  }
+}

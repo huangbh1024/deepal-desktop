@@ -1,0 +1,458 @@
+[
+  {
+    "场景": "安装版本",
+    "结果": {
+      "sdk": 34,
+      "abi": "x86_64",
+      "isEmulator": true,
+      "brand": "REDMI",
+      "model": "25060RK16C",
+      "display": "1920x1080",
+      "isCar": false,
+      "version": "4.10"
+    }
+  },
+  {
+    "场景": "真实UDP有目标、损坏帧保留、合法空帧清场",
+    "结果": {
+      "visible": {
+        "active": true,
+        "live": false,
+        "ageMs": -1,
+        "seq": 0,
+        "datagrams": 0,
+        "mode": "",
+        "hostLight": null,
+        "lanes": [],
+        "path": [],
+        "stops": [],
+        "objs": []
+      },
+      "populated": {
+        "active": true,
+        "live": true,
+        "ageMs": 829,
+        "seq": 0,
+        "datagrams": 1,
+        "mode": "",
+        "hostLight": null,
+        "lanes": [],
+        "path": [],
+        "stops": [],
+        "objs": [
+          {
+            "id": 42,
+            "t": "Car",
+            "s": 10,
+            "lat": -2,
+            "yaw": 0
+          }
+        ]
+      },
+      "retained": {
+        "active": true,
+        "live": true,
+        "ageMs": 1965,
+        "seq": 0,
+        "datagrams": 2,
+        "mode": "",
+        "hostLight": null,
+        "lanes": [],
+        "path": [],
+        "stops": [],
+        "objs": [
+          {
+            "id": 42,
+            "t": "Car",
+            "s": 10,
+            "lat": -2,
+            "yaw": 0
+          }
+        ]
+      },
+      "cleared": {
+        "active": true,
+        "live": true,
+        "ageMs": 822,
+        "seq": 0,
+        "datagrams": 3,
+        "mode": "",
+        "hostLight": null,
+        "lanes": [],
+        "path": [],
+        "stops": [],
+        "objs": []
+      },
+      "清场毫秒": 975
+    }
+  },
+  {
+    "场景": "SR短遮罩不反复退订",
+    "结果": true
+  },
+  {
+    "场景": "声浪服务快速启动停止再启动",
+    "结果": {
+      "service": {
+        "active": false,
+        "serviceRequested": true,
+        "serviceRunning": true,
+        "requestedId": -1,
+        "routedId": -1,
+        "routedName": "",
+        "requestedIds": [],
+        "routedIds": [],
+        "routedNames": [],
+        "failedIds": [],
+        "routeReady": false,
+        "droppedChunks": 0,
+        "error": "",
+        "testRunning": false,
+        "testPhase": "idle",
+        "testResult": "idle",
+        "sampleRate": 48000,
+        "queuedChunks": 0
+      },
+      "stopped": {
+        "active": false,
+        "serviceRequested": false,
+        "serviceRunning": false,
+        "requestedId": -1,
+        "routedId": -1,
+        "routedName": "",
+        "requestedIds": [],
+        "routedIds": [],
+        "routedNames": [],
+        "failedIds": [],
+        "routeReady": false,
+        "droppedChunks": 0,
+        "error": "",
+        "testRunning": false,
+        "testPhase": "idle",
+        "testResult": "idle",
+        "sampleRate": 48000,
+        "queuedChunks": 0
+      }
+    }
+  },
+  {
+    "场景": "真实扫描代次完成与页面回调",
+    "结果": {
+      "generation": 2,
+      "scanned": {
+        "generation": 2,
+        "completedGeneration": 2,
+        "scanning": false,
+        "error": "",
+        "count": 1
+      },
+      "回调": [
+        {
+          "generation": 2,
+          "completedGeneration": 1,
+          "scanning": true,
+          "error": "",
+          "count": 1
+        },
+        {
+          "generation": 2,
+          "completedGeneration": 2,
+          "scanning": false,
+          "error": "",
+          "count": 1
+        }
+      ],
+      "tracks": [
+        {
+          "i": 0,
+          "id": 1000000444,
+          "title": "000_本地媒体验收",
+          "artist": "未知艺人",
+          "album": "Music",
+          "dur": 45000,
+          "art": ""
+        }
+      ]
+    }
+  },
+  {
+    "场景": "本地首曲、暂停与恢复不误控第三方",
+    "结果": {
+      "local": {
+        "native": {
+          "playing": true,
+          "index": 0,
+          "title": "000_本地媒体验收",
+          "artist": "未知艺人",
+          "album": "Music",
+          "pos": 214,
+          "dur": 45000,
+          "artKey": "content://media/external/audio/media/1000000444",
+          "loop": 0,
+          "count": 1,
+          "source": "local",
+          "mediaAccess": true,
+          "scanGeneration": 2,
+          "scanCompletedGeneration": 2,
+          "scanning": false,
+          "scanError": "",
+          "art": ""
+        },
+        "page": {
+          "open": true,
+          "playing": false,
+          "source": "local",
+          "index": 0,
+          "title": "000_本地媒体验收",
+          "artist": "未知艺人",
+          "album": "Music",
+          "pos": 0,
+          "dur": 45000,
+          "art": "",
+          "loop": 0,
+          "volume": 33,
+          "mock": false,
+          "tracks": [
+            {
+              "id": 1000000444,
+              "title": "000_本地媒体验收",
+              "artist": "未知艺人",
+              "album": "Music",
+              "dur": 45000,
+              "art": ""
+            }
+          ]
+        }
+      },
+      "paused": {
+        "native": {
+          "playing": false,
+          "index": 0,
+          "title": "000_本地媒体验收",
+          "artist": "未知艺人",
+          "album": "Music",
+          "pos": 320,
+          "dur": 45000,
+          "artKey": "content://media/external/audio/media/1000000444",
+          "loop": 0,
+          "count": 1,
+          "source": "local",
+          "mediaAccess": true,
+          "scanGeneration": 2,
+          "scanCompletedGeneration": 2,
+          "scanning": false,
+          "scanError": "",
+          "art": ""
+        },
+        "page": {
+          "open": true,
+          "playing": false,
+          "source": "local",
+          "index": 0,
+          "title": "000_本地媒体验收",
+          "artist": "未知艺人",
+          "album": "Music",
+          "pos": 320,
+          "dur": 45000,
+          "art": "",
+          "loop": 0,
+          "volume": 33,
+          "mock": false,
+          "tracks": [
+            {
+              "id": 1000000444,
+              "title": "000_本地媒体验收",
+              "artist": "未知艺人",
+              "album": "Music",
+              "dur": 45000,
+              "art": ""
+            }
+          ]
+        }
+      },
+      "resumed": {
+        "native": {
+          "playing": true,
+          "index": 0,
+          "title": "000_本地媒体验收",
+          "artist": "未知艺人",
+          "album": "Music",
+          "pos": 321,
+          "dur": 45000,
+          "artKey": "content://media/external/audio/media/1000000444",
+          "loop": 0,
+          "count": 1,
+          "source": "local",
+          "mediaAccess": true,
+          "scanGeneration": 2,
+          "scanCompletedGeneration": 2,
+          "scanning": false,
+          "scanError": "",
+          "art": ""
+        },
+        "page": {
+          "open": true,
+          "playing": false,
+          "source": "local",
+          "index": 0,
+          "title": "000_本地媒体验收",
+          "artist": "未知艺人",
+          "album": "Music",
+          "pos": 320,
+          "dur": 45000,
+          "art": "",
+          "loop": 0,
+          "volume": 33,
+          "mock": false,
+          "tracks": [
+            {
+              "id": 1000000444,
+              "title": "000_本地媒体验收",
+              "artist": "未知艺人",
+              "album": "Music",
+              "dur": 45000,
+              "art": ""
+            }
+          ]
+        }
+      },
+      "probe": {
+        "active": true,
+        "playing": false,
+        "title": "验收第三方曲目",
+        "position": 0,
+        "onPlay": 0,
+        "onPause": 0,
+        "onSkipNext": 0,
+        "onSkipPrevious": 0,
+        "onSeekTo": 0,
+        "lastCommand": "reset",
+        "uptime": 104271
+      }
+    }
+  },
+  {
+    "场景": "第三方会话定向播控",
+    "结果": {
+      "session": {
+        "native": {
+          "source": "session",
+          "sourcePkg": "com.flynn.mediaprobe",
+          "sourceName": "媒体会话验收",
+          "mediaAccess": true,
+          "playing": false,
+          "index": -1,
+          "title": "验收第三方曲目",
+          "artist": "媒体会话夹具",
+          "album": "暂停时保留元数据",
+          "pos": 0,
+          "dur": 180000,
+          "artKey": "ms:com.flynn.mediaprobe|验收第三方曲目|媒体会话夹具|0",
+          "lyricPrev": "",
+          "lyric": "",
+          "lyricNext": "",
+          "loop": 0,
+          "count": 1,
+          "scanGeneration": 2,
+          "scanCompletedGeneration": 2,
+          "scanning": false,
+          "scanError": "",
+          "art": ""
+        },
+        "page": {
+          "open": true,
+          "playing": false,
+          "source": "local",
+          "index": 0,
+          "title": "000_本地媒体验收",
+          "artist": "未知艺人",
+          "album": "Music",
+          "pos": 320,
+          "dur": 45000,
+          "art": "",
+          "loop": 0,
+          "volume": 33,
+          "mock": false,
+          "tracks": [
+            {
+              "id": 1000000444,
+              "title": "000_本地媒体验收",
+              "artist": "未知艺人",
+              "album": "Music",
+              "dur": 45000,
+              "art": ""
+            }
+          ]
+        }
+      },
+      "controlled": {
+        "active": true,
+        "playing": false,
+        "title": "验收第三方曲目",
+        "position": 5000,
+        "onPlay": 1,
+        "onPause": 1,
+        "onSkipNext": 1,
+        "onSkipPrevious": 1,
+        "onSeekTo": 1,
+        "lastCommand": "暂停回调",
+        "uptime": 107908
+      }
+    }
+  },
+  {
+    "场景": "指定会话消失清空标题封面和进度",
+    "结果": {
+      "native": {
+        "source": "session",
+        "playing": false,
+        "index": -1,
+        "title": "",
+        "artist": "",
+        "album": "",
+        "artKey": "",
+        "sourcePkg": "",
+        "sourceName": "",
+        "lyric": "",
+        "lyricPrev": "",
+        "lyricNext": "",
+        "pos": 0,
+        "dur": 0,
+        "count": 0,
+        "loop": 0,
+        "mediaAccess": true,
+        "unavailable": true,
+        "scanGeneration": 2,
+        "scanCompletedGeneration": 2,
+        "scanning": false,
+        "scanError": "",
+        "art": ""
+      },
+      "page": {
+        "open": true,
+        "playing": false,
+        "source": "session",
+        "index": -1,
+        "title": "",
+        "artist": "",
+        "album": "",
+        "pos": 0,
+        "dur": 0,
+        "art": "",
+        "loop": 0,
+        "volume": 33,
+        "mock": false,
+        "tracks": [
+          {
+            "id": 1000000444,
+            "title": "000_本地媒体验收",
+            "artist": "未知艺人",
+            "album": "Music",
+            "dur": 45000,
+            "art": ""
+          }
+        ]
+      }
+    }
+  }
+]

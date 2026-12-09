@@ -1,0 +1,19 @@
+{
+  "GPU不可用返回空": true,
+  "原模型着色失败返回空": true,
+  "请求": [
+    "webgl",
+    "webgl",
+    "webgl",
+    "webgl",
+    "experimental-webgl",
+    "experimental-webgl"
+  ],
+  "错误": [
+    "GPU SR 渲染不可用",
+    "GPU SR 渲染不可用"
+  ],
+  "无强制软件入口": true,
+  "无软件诊断": true,
+  "画布未替换": true
+}
